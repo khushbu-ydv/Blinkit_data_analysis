@@ -1,0 +1,26 @@
+BLINKIT-STYLE DATA CLEANING REPORT (SYNTHETIC DATA)
+====================================================
+Input file: data\blinkit_raw_data.csv
+Output file: data\blinkit_clean_data.csv
+Rows before cleaning: 50,250
+Rows after cleaning:  50,000
+Duplicate rows found before cleaning: 250
+Missing cells before cleaning: 26,383
+Missing cells after cleaning: 0
+Columns in cleaned dataset: 15
+Output missing values by column:
+Item_type                    0
+Item_fat_content             0
+Item_weight                  0
+Item_visibility              0
+Item_MRP                     0
+Discount_rate                0
+Discount_percent             0
+Outlet_identifier            0
+Outlet_establishment_year    0
+Outlet_age                   0
+Outlet_size                  0
+Outlet_location_type         0
+Outlet_type                  0
+Item_outlet_sales            0
+Sales_per_MRP                0
